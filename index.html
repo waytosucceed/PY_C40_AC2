@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python -Activities</title>
+    <link rel="icon" type="image/x-icon" href="Logo_last.png" />
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header class="header">
+        <img src="./logo/Logo.png" alt="Logo" class="logo" />
+        <img src="./logo/header.png" alt="Header" class="header-image" />
+    </header>
+
+    <!-- <p style="text-align: center; font-size: 1.7rem; font-weight: bold; margin-bottom: 0;">Mini Activity</p> -->
+    <p style="text-align: center; font-size: 1.7rem; font-weight: bold; margin-bottom: 0;">Activity
+        <!-- <br>👉🏽<a href="https://github.com/WayToSucceed-Coding/Class-27-Activity-Template.git" target="_blank" class="button">Click To Get Images</a> -->
+    </p>
+    <!-- <p style="text-align: center; font-size: 1.7rem; font-weight: bold; margin-bottom: 0;">Let's consider you are building a social media app for connecting people with similar hobbies. <br>A social media app requires you to store details of registered people.</p> -->
+    <main style="width: 90%;">
+        <section id="activity1">
+            <h2>Activity 1</h2>
+           <p style="font-size: 1.4rem;">
+            <b>
+                Step 1: Open Your Project
+            </b>
+           </p>
+           <ul style="font-size: 1.4rem;">
+            <li>Open the folder you created in the previous class.</li>
+            <li>Inside that folder, open main.py.</li>
+           </ul>
+           <p style="font-size: 1.4rem;">
+            <b>Step 2: Creating Font</b>
+<br>Create a <b>font</b> object using <b>pygame.font.Font(fontName, size)</b> to specify the text style and size.
+           </p>
+           <ul style="font-size: 1.4rem;">
+            <li>Use None for the default font.</li>
+            <li>Set font size to a suitable value (e.g., 36).</li>
+           </ul>
+           <img src="./images/Image_14.png" width="40%" alt="">
+           <p style="font-size: 1.4rem;">
+            <b>Step 3: Converting Text to an Image</b>
+<br>Inside the <b>if game_state== ‘play’,</b> convert score and lives to text images using <b>font.render(text, antialias, color)</b>.
+           </p>
+           <ul style="font-size: 1.4rem;">
+            <li>Use f"Score: {score}" and f"Lives: {lives}" for text.</li>
+            <li>Set <b>antialias=True</b> for smoother text.</li>
+            <li>Set <b>color=(255, 255, 255)</b> for white text.</li>
+           </ul>
+           <img src="./images/Image_15.png" width="80%" alt="">
+           <p style="font-size: 1.4rem;">
+            <b>Step 4: Displaying Text on the Screen</b>
+<br>Use <b>screen.blit()</b> to draw the text images on the screen.
+           </p>
+           <ul style="font-size: 1.4rem;">
+            <li>Place score at (10, 10) (top-left corner).</li>
+            <li>Place lives at (WIDTH - 150, 10) (top-right corner).</li>
+           </ul>
+           <img src="./images/Image_16.png" width="80%" alt="">
+           <p style="font-size: 1.4rem;">
+            <b>Step 5: Checking for Game Over</b>
+<br>Check if the game should end by verifying if lives == 0.
+
+           </p>
+           <ul style="font-size: 1.4rem;">
+            <li>If True, set game_state = 'end'.</li>
+           </ul>
+           <img src="./images/Image_17.png" width="80%" alt="">
+           <p style="font-size: 1.4rem;">
+            <b>Step 6: Loading the Game Over Screen</b>
+<br>Load the game-over background image and store it in <b>restart_bg</b>.
+<br><img src="./images/Image_18.png" width="50%" alt="">
+<br><br><b>Step 7: Displaying the Game Over Screen</b>
+<br>Display this image inside the else block where the game is in the "end" state.
+<br><img src="./images/Image_19.png" width="40%" alt="">
+<br><br><b>Step 8: Creating a Reset Function</b>
+<br>Create a reset() function to restart the game.
+
+           </p>
+           <ul style="font-size: 1.4rem;">
+            <li>Set game_state = 'play'.</li>
+            <li>Set score = 0 and lives = 3.</li>
+            <li>Set last_spawn_time to 0.</li>
+            <li>Set objects to empty list.</li>
+           </ul>
+           <img src="./images/Image_20.png" width="40%" alt="">
+           <p style="font-size: 1.4rem;">
+            Use global to modify original variables.
+
+
+
+
+
+
+
+
+<br><br><b>Step 9: Restarting the Game by Pressing ‘R’</b>
+
+<br>Check if the user presses R to restart the game.
+<br>In the event loop, check <b>event.type == pygame.KEYDOWN</b> and <b>event.key == pygame.K_r</b> and <b>game_state == 'end'</b>. If all conditions are <b>True</b>, call <b>reset()</b>.
+<br><img src="./images/Image_21.png" width="60%" alt="">
+<br><br><b>Step 10: Loading Sound Effects</b>
+<br>Load sound effects using pygame.mixer.Sound(path) and store them in variables.
+
+<br><br><b>Example:</b>
+
+           </p>
+           <ul style="font-size: 1.4rem;">
+            <li><b>fruit_cut_sound</b> for fruit slicing sound.</li>
+            <li><b>bomb_cut_sound</b> for bomb explosion sound.</li>
+           </ul>
+           <img src="./images/Image_22.png" width="50%" alt="">
+           <p style="font-size: 1.4rem;">
+            <b>Step 11: Playing Sound</b>
+<br>Play the sounds when appropriate:
+
+           </p>
+           <ul style="font-size: 1.4rem;">
+            <li>Call <b>fruit_cut_sound.play()</b> when a fruit is sliced.</li>
+            <li>Call <b>bomb_cut_sound.play()</b> when a bomb is sliced.</li>
+           </ul>
+           <img src="./images/Image_23.png" width="23%" alt="">
+
+        </section>
+
+        <!-- <section id="activity2">
+            <h2>Activity 2: Creating a package</h2>
+            <p>
+                <b>Step 1:</b> Inside your previous Class 24 folder, create a new folder named emotion_emoji.
+                <br>This folder will be your Python package.
+                <br><img  width="25%" src="./images/Image_46.png" alt="">
+
+                <br><br><b>Step 2:</b> Move emojis.py and emoji_converter.py inside emotion_emoji folder. Click ‘OK’ on the prompt that appears.
+                <br><img  width="25%" src="./images/Image_47.png" alt="">
+                <br><br><img  width="65%" src="./images/Image_48.png" alt="">
+
+
+                <br><br><b>Step 3:</b> Make emotion_emoji a Package
+                <br>Inside the emotion_emoji folder, create a new file named __init__.py.
+                <br>This file tells Python that emotional_emoji is a package.
+                <br>You can leave this file empty for now.
+                <br><img  width="30%" src="./images/Image_49.png" alt="">
+
+
+                <br><br><b>Step 4:</b> Modify emoji_converter.py
+                <br>Open emoji_converter.py.
+                <br>Remove the line where we call ask_user_for_emotion()
+                <br>Keep only the logic that converts an emotion into an emoji using the imported function.
+                <br>Save the file.
+                <br><img  width="70%" src="./images/Image_50.png" alt="">
+
+
+                <br><br><b>Step 5:</b> Create a New File (main.py)
+                <br>Inside the Class 24 folder, create a new file named main.py.
+                <br><img  width="25%" src="./images/Image_51.png" alt="">
+                <br>In this file, you will:
+
+            </p>
+            <ul style="font-size: 1.4rem;">
+                <li>Import the ask_user_for_emotion() function from emoji_converter.py as ask
+                    <br><img  width="65%" src="./images/Image_52.png" alt="">
+                </li><br>
+                <li>Use a special condition to ensure that the ask() function runs only if main.py is the main module being executed (i.e., not when imported into another file)
+                    <br><img  width="65%" src="./images/Image_53.png" alt="">
+                </li>
+                <li>Save the file.</li>
+            </ul>
+            <p>
+               <b> Step 6:</b> Run the Program
+               <br>Open main.py in VS Code.
+               <br>Click on the Run (▶) button at the top right.
+               <br>Enter an emotion when prompted and check the output.
+
+            </p>
+        </section> -->
+    
+        <!-- <section id="activity2">
+            <h2>Activity 2</h2>
+            <p>
+                You will build a Time Machine Simulator to explore the Past and Future. You write code that takes you to different years and shows exciting events from that era! 
+                <br><br>
+                Here are the things you need to do:
+                
+            </p>
+            <ul style="font-size: 1.2rem;">
+                <li>
+                    <b>Create a parent class named TimeMachine</b> with attributes year and method travel() that returns the year you are traveling to.
+                </li>
+                <li>
+                    <b>Create a child class of TimeMachine named Past</b> that overrides the travel() method of the parent class and displays the event based on the year. Here are examples of some events, feel free to add your creativity:
+                    <ul>
+                        <li>Before 1500: "Great Wall of China being built!"</li>
+                        <li>1500–1800: "Mozart is performing live!"</li>
+                        <li>After 1800: "The Industrial Revolution is starting!"</li>
+                    </ul>
+                </li>
+                <li>
+                    <b>Create a child class of TimeMachine named Future</b> that overrides the travel() method of the parent class and displays the event based on the year. Here are examples of some events, feel free to add your creativity:
+                    <ul>
+                        <li>Before 2500: "Solar-powered spaceships everywhere!"</li>
+                        <li>2500–3000: "Robots as smart as humans!"</li>
+                        <li>After 3000: "Humans are living on other planets!"</li>
+                    </ul>
+                </li>
+                <li>
+                    <b>Create objects of Past and Future classes, pass the year as an argument, and call the travel() method.</b>
+                </li>
+               
+            </ul>
+            
+            <button class="show-answer-btn" id="show-answer-btn2">Show Code</button><br>
+            <img src="./images/2.png" class="answer-img" id="answer-img2" alt="Code example for transforming fruit names" style="max-width: 100%; display: none;">
+            <img src="./images/3.png" class="answer-img" id="answer-img3" alt="Code example for transforming fruit names" style="max-width: 100%; display: none;">
+        </section> -->
+    
+        
+    </main>
+    
+    
+    
+        
+     <br>
+
+    <button class="challenge-btn" onclick="window.location.href='challenges.html'">Challenges</button>
+<br> <br>
+<script>
+     document.getElementById('show-answer-btn1').addEventListener('click', function() {
+         var img1 = document.getElementById('answer-img1');
+         var img3 = document.getElementById('answer-img2');
+        
+         if (img1.style.display === 'none' || img1.style.display === '') {
+             img1.style.display = 'block';
+             img3.style.display = 'block'; // Show answer-img3 as well
+             this.textContent = 'Hide Answer';
+         } else {
+             img1.style.display = 'none';
+             img3.style.display = 'none'; // Hide answer-img3 as well
+             this.textContent = 'Show Answer';
+        }
+    });
+    // document.addEventListener('DOMContentLoaded', function () {
+    //     for (let i = 1; i <= 1; i++) {
+    //         const showAnswerBtn = document.getElementById('show-answer-btn' + i);
+    //         const img = document.getElementById('answer-img' + i);
+
+    //         // Create the container div
+    //         const container = document.createElement('div');
+    //         container.classList.add('image-container');
+    //         img.parentNode.insertBefore(container, img);
+    //         container.appendChild(img);
+
+    //         // Create the full-screen icon
+    //         const icon = document.createElement('span');
+    //         icon.classList.add('fullscreen-icon');
+    //         icon.innerHTML = '⛶';
+    //         icon.style.color = 'white'; 
+    //         icon.style.display = 'none'; // Initially hide the icon
+    //         container.appendChild(icon);
+
+    //         // Event listener to show/hide image and icon
+    //         showAnswerBtn.addEventListener('click', function() {
+    //             if (img.style.display === 'none' || img.style.display === '') {
+    //                 img.style.display = 'block';
+    //                 icon.style.display = 'block'; // Show the icon when the image is displayed
+    //                 this.textContent = 'Hide Code';
+    //             } else {
+    //                 img.style.display = 'none';
+    //                 icon.style.display = 'none'; // Hide the icon when the image is hidden
+    //                 this.textContent = 'Show Code';
+    //             }
+    //         });
+
+    //         // Add full-screen functionality
+    //         icon.addEventListener('click', function () {
+    //             openFullscreen(img.src);
+    //         });
+
+    //         img.style.display = 'none'; // Initially hide the image
+    //     }
+    // });
+
+
+    // function openFullscreen(imageSrc) {
+    //     let fullScreenWindow = window.open("");
+    //     fullScreenWindow.document.write(`<img src="${imageSrc}" style="width: 100%; height: auro;">`);
+    //     fullScreenWindow.document.body.style.margin = "0";
+    //     fullScreenWindow.document.body.style.overflow = "hidden";
+    // }
+    function openFullscreen(imageSrc) {
+    let fullScreenWindow = window.open("");
+    fullScreenWindow.document.write(`
+        <img src="${imageSrc}" style="display: block; max-width: 100%; max-height: 100vh; margin: auto;">
+    `);
+    fullScreenWindow.document.body.style.margin = "0";
+}
+
+</script>
+
+
+</body>
+</html>

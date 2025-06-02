@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Challenges</title>
+    <link rel="stylesheet" href="styles1.css">
+</head>
+<style>
+    main{
+        width: 90%;
+        /* grid-template-columns: repeat(1, 1fr);
+        display: flex; */
+        /* justify-content: center;
+        align-items: center; */
+
+    }
+</style>
+<body>
+    <header class="header">
+        <img src="./logo/Logo.png" alt="Logo" class="logo" />
+        <img src="./logo/header.png" alt="Header" class="header-image" />
+    </header>
+
+    <p style="text-align: center; font-size: 1.7rem; font-weight: bold; margin-bottom: 0;">Challenges
+        <!-- 👉🏽<a href="https://colab.research.google.com/drive/1HPiyNfqd8ajLVeF4mJgyTQlMFCFWuFiy?usp=sharing" target="_blank" class="button">Open Template</a> -->
+    </p>
+    <main>
+        
+        <section id="activity1">
+            <h2>Challenge: High Score Tracking, Spawn Speed Adjustment, and Bomb Probability Tuning</h2>
+            <p style="font-size: 1.2rem;">
+                In this activity, you'll add features to keep track of the highest score and make the game more exciting by speeding up how fast objects appear as you score more points. You'll also adjust the chance of bombs appearing, making them less likely to show up.
+
+<!-- <br><br><b>Output:</b> -->
+
+
+<br><br><b>Step 1: Initialize High Score</b>
+<br>Create a variable high_score outside the game loop to store the highest score and set it to 0.
+<br><img src="./images/Image_25.png" width="35%" alt="">
+
+<br><br><b>Step 2: Update High Score</b>
+<br>Inside the if game_state == 'play' block, check if score > high_score. If true, set high_score = score.
+<br><img src="./images/Image_26.png" width="60%" alt="">
+
+
+<br><br><b>Step 3: Display High Score</b>
+        
+            </p>
+            <ul style="font-size: 1.2rem;">
+                <li>Inside the if game_state == 'play' block, create a text surface for the high score.
+                    <br><img src="./images/Image_27.png" width="50%" alt="">
+                </li>
+                <br><li>Draw it on the screen at a suitable location, for example, screen.blit(high_score_text, (WIDTH // 2 - 100, 10)).
+                    <br><img src="./images/Image_28.png" width="50%" alt="">
+                </li>
+            </ul>
+            <p>
+                
+
+<br><br><b>Step 4: Initialize min_spawn_interval and spawn_decrement</b>
+<br>Create a variable min_spawn_interval and spawn_decrement outside the game loop to control the spawn speed of objects and set it to 500 and 100 respectively.
+<br><img src="./images/Image_29.png" width="50%" alt="">
+<br><br><b>Step 5: Decrease Spawn Interval</b>
+<br>Inside the if game_state == 'play' block, check if score > 0 and score % 10 == 0 and spawn_interval > min_spawn_interval. If true, decrease the spawn_interval by spawn_decrement.
+<br><img src="./images/Image_30.png" width="50%" alt="">
+<br><br><b>Step 6: Reset Spawn Interval in Reset Function</b>
+<br>Inside the reset() function, use the keyword global to modify the spawn_interval variable and reset it to its initial value (e.g., 2000 milliseconds) so that the game starts with the original spawn speed.
+<br><img src="./images/Image_31.png" width="50%" alt="">
+
+<br><br><b>Step 7: Locate Bomb Generation Code</b>
+<br>Locate the part of the code where it is being decided whether the object is a bomb inside the game loop.
+<br><img src="./images/Image_32.png" width="50%" alt="">
+
+<br><br><b>Step 8: Modify Bomb Probability</b>
+<br>In the line where is_bomb = random.randint(0,1)==1, modify it to is_bomb = random.randint(1, 5) == 5. This ensures that a bomb has a 1 in 5 chance of spawning.
+<br><img src="./images/Image_33.png" width="50%" alt="">
+            </p>
+            
+           
+            
+            
+            <!-- <div style="display: flex;">
+                <div style="width: 50%;">
+                    <button class="show-answer-btn" id="show-answer-btn2">Show Code</button>
+            <img src="./images/Image_27.png" class="answer-img" id="answer-img2" alt="Student selection example" style="width: 70%; display: none;">
+                </div>
+                <div style="width: 50%;">
+                    <button class="show-answer-btn" id="show-answer-btn1">Output</button>
+            <img src="./images/Image_28.png" class="answer-img" id="answer-img1" alt="Student selection example" style="width: 90%; display: none;">
+                </div>
+            </div> -->
+            
+        </section>
+
+ 
+    </main>
+    
+    
+    
+    
+
+    <button class="goback" onclick="window.location.href='index.html'">Go Back</button>
+    <br>
+
+    <script>
+    document.addEventListener('DOMContentLoaded', function () {
+        // CODE BUTTON
+        const showCodeBtn = document.getElementById('show-answer-btn2');
+        const codeImg = document.getElementById('answer-img2');
+        codeImg.style.display = 'none';
+
+        showCodeBtn.addEventListener('click', function () {
+            if (codeImg.style.display === 'none' || codeImg.style.display === '') {
+                codeImg.style.display = 'block';
+                this.textContent = 'Hide Code';
+            } else {
+                codeImg.style.display = 'none';
+                this.textContent = 'Show Code';
+            }
+        });
+
+        // OUTPUT BUTTON
+        const showOutputBtn = document.getElementById('show-answer-btn1');
+        const outputImg = document.getElementById('answer-img1');
+        outputImg.style.display = 'none';
+
+        showOutputBtn.addEventListener('click', function () {
+            if (outputImg.style.display === 'none' || outputImg.style.display === '') {
+                outputImg.style.display = 'block';
+                this.textContent = 'Hide Output';
+            } else {
+                outputImg.style.display = 'none';
+                this.textContent = 'Output';
+            }
+        });
+    });
+</script>
+
+
+</body>
+</html>
